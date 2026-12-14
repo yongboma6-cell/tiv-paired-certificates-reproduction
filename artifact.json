@@ -1,0 +1,367 @@
+{
+  "artifact_version": "v0.1.0",
+  "manuscript_title": "Diagnosing Geometric Surrogate-Induced Infeasibility in Vehicle Prediction with Paired Certificates",
+  "manuscript_revision_sha256": "349ff882d77700a435a0b5e6ebd03d7affd08acec0bf5e84f3fb05b101fea3bc",
+  "main_pages": 9,
+  "scope": "Saved proof verification for one identified BR1 pair; reaggregation from frozen records",
+  "data_and_code": {
+    "data/br1-primary.csv": {
+      "upstream": [
+        {
+          "file": "br1-primary.csv",
+          "sha256": "57514d0b95f6efc5afbc521b297d3721ff5849fc1626b15cc5d060c68c1a4e73"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "record_id",
+        "cohort",
+        "threshold_m",
+        "input_id",
+        "new_paired_loss",
+        "new_proxy",
+        "new_rectangle"
+      ]
+    },
+    "data/geometry-conditions.csv": {
+      "upstream": [
+        {
+          "file": "geometry-conditions.csv",
+          "sha256": "17a8d53c63a64a121b8fdc349c46178b1c61d9e88584e5dab52c8e96dc47de07"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "design_id",
+        "condition_id",
+        "threshold_m",
+        "tolerance_m",
+        "proxy"
+      ]
+    },
+    "data/geometry-nodes.csv": {
+      "upstream": [
+        {
+          "file": "geometry-nodes.csv",
+          "sha256": "c75aeaac51b6fb54e0cd34e476625966dca00efe73a6146293aa47152ef274c7"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "design_id",
+        "condition_id",
+        "node",
+        "status",
+        "scalar_upper_m"
+      ]
+    },
+    "data/b2-outcomes.csv": {
+      "upstream": [
+        {
+          "file": "b2-outcomes.csv",
+          "sha256": "d1d744d4f64edf8e96c8a8047a4a4c42a3275b481aa8c45775d103747d2c0f13"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "state",
+        "threshold_m",
+        "affirmative_pair_BR1",
+        "affirmative_pair_M2",
+        "BR1_proxy",
+        "BR1_rectangle",
+        "M2_proxy",
+        "M2_rectangle"
+      ]
+    },
+    "data/b2-transfers.csv": {
+      "upstream": [
+        {
+          "file": "b2-transfers.csv",
+          "sha256": "fa85d6445dd21e6f305281ff4e08cf84b260323fb75278d86bd08b57475a5ad9"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "task",
+        "state",
+        "threshold_m",
+        "source",
+        "target",
+        "target_rectangle",
+        "target_support",
+        "paired_pose_bound_sufficient",
+        "target_minimum_lower_m"
+      ]
+    },
+    "data/c3-call-projection.csv.gz": {
+      "upstream": [
+        {
+          "file": "c3-call-projection.csv",
+          "sha256": "7337719367461e863a72756da9fcb13f7ed9b8482a9e0c374d02f6612b3459e8"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "method",
+        "batch",
+        "repeat",
+        "input",
+        "status",
+        "hard",
+        "relax",
+        "initial_pass",
+        "output_hash"
+      ]
+    },
+    "data/c3-group-projection.csv": {
+      "upstream": [
+        {
+          "file": "c3-group-projection.csv",
+          "sha256": "55c39cd05d990247920e09b85722c8bea28a116bd4847a0e2edce59a203d4ec9"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "method",
+        "seed_cluster",
+        "wall_s"
+      ]
+    },
+    "data/closed-loop.csv": {
+      "upstream": [
+        {
+          "file": "closed-loop.csv",
+          "sha256": "60ccb49f48ba8039dd00239cb791e32a06db36948f0a126f9acad2e425fc2c43"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "design_id",
+        "censored_A",
+        "censored_B",
+        "overlap_s_A",
+        "overlap_s_B",
+        "overlap_s_B_minus_A",
+        "below_1m_s_B_minus_A",
+        "minimum_obb_m_B_minus_A"
+      ]
+    },
+    "data/b-c-source.csv": {
+      "upstream": [
+        {
+          "file": "b-c-source.csv",
+          "sha256": "45b67ec8b85a1ceb2dadc40d12d6d383924f833ad5d57c96c963e362ef3a87e4"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "source",
+        "arm",
+        "minimum_m",
+        "request_kneq_s",
+        "peak_jerk_mps3"
+      ]
+    },
+    "data/near-threshold/sources.csv": {
+      "upstream": [
+        {
+          "file": "sources.csv",
+          "sha256": "27f4851fc1f04865209ecd0f3d3d2a66b39a02076a3f9269853c41d79b12b39b"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "source",
+        "cohort",
+        "prefix_sha256"
+      ]
+    },
+    "data/near-threshold/launcher.csv": {
+      "upstream": [
+        {
+          "file": "launcher.csv",
+          "sha256": "c369c49df4abc397f3094102477f843f869f8bc68d601e7d1a06420ddd992930"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "cohort",
+        "solver_attempted"
+      ]
+    },
+    "data/near-threshold/development.csv": {
+      "upstream": [
+        {
+          "file": "development.csv",
+          "sha256": "f8f439ef0da28c977ab3d15bd094d2eb1b3fc76909a35ea8e59529527036a6b5"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "source",
+        "node",
+        "error_lo_m",
+        "error_hi_m"
+      ]
+    },
+    "data/near-threshold/explicit-decisions.csv": {
+      "upstream": [
+        {
+          "file": "explicit-decisions.csv",
+          "sha256": "aab93a01707e489a5e2839edef2983bd248ee57efa85fbd5405fc3bc3e9d9f64"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "level",
+        "source",
+        "node",
+        "threshold_m",
+        "method",
+        "predicted",
+        "native",
+        "classification"
+      ]
+    },
+    "data/near-threshold/tasks.csv": {
+      "upstream": [
+        {
+          "file": "tasks.csv",
+          "sha256": "06e5f3d711f919ec3668fd19b02d65730312781ceba52a7457a36dd37cb4e94e"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order",
+      "columns": [
+        "source",
+        "arm",
+        "actual_bin",
+        "target_bin",
+        "native_min_m",
+        "predicted_min_m",
+        "limiting_native_node",
+        "limiting_prediction_node",
+        "native_1.000",
+        "native_1.005"
+      ]
+    },
+    "data/near-threshold/nodes.csv": {
+      "upstream": [
+        {
+          "file": "nodes.csv",
+          "sha256": "9b4be8bc1cc5e427d73f7e2b0081e1cf421a2ba5876feca289bc94335e464f9b"
+        }
+      ],
+      "projection": "Exact saved field strings in their original order. FIXED rows only for near-threshold nodes.",
+      "columns": [
+        "source",
+        "arm",
+        "node",
+        "predicted_m",
+        "native_m",
+        "error_m",
+        "predicted_lo_m",
+        "predicted_hi_m",
+        "native_lo_m",
+        "native_hi_m",
+        "error_lo_m",
+        "error_hi_m",
+        "rel_center_error_upper_m",
+        "yaw_error_upper_rad",
+        "E4_pose_member"
+      ]
+    },
+    "data/near-threshold/calibration.json": {
+      "upstream": [
+        {
+          "file": "calibration.json",
+          "sha256": "98951e6a9d754bbda205c5933391b237ca42bb9d7319c07669119e745be60ded"
+        }
+      ],
+      "projection": "Frozen error-band endpoints"
+    },
+    "data/near-threshold/clean-native-repeat.json": {
+      "upstream": [
+        {
+          "file": "clean-native-repeat.json",
+          "sha256": "09ee8c82e17b7c3c09a0725c2c5bcef4c7b2b77a0fffd321a8bc7239c1f98f2e"
+        }
+      ],
+      "projection": "Recorded bitwise repeat flags"
+    },
+    "data/N040_1.000.json": {
+      "upstream": [
+        {
+          "file": "N040_1.000.json",
+          "sha256": "5745cbb8dbb783d75dbeacb99791b67f169ceaba57bd0ff436c854b1205b5cd3"
+        }
+      ],
+      "projection": "Complete original binary64 input, all split and leaf payloads, and the matching rectangle command and directions"
+    },
+    "tiv_repro/br1_numeric.py": {
+      "upstream": [
+        {
+          "file": "independent_core.py",
+          "sha256": "63f72dbf831a76f1b6f76a5a71abe34fc5332f67cd4e623c7af11d65943d6dbe"
+        }
+      ],
+      "projection": "Numerical routines only. Relative import of the bundled event integrator."
+    },
+    "tiv_repro/br1_events.py": {
+      "upstream": [
+        {
+          "file": "braking_independent.py",
+          "sha256": "aaee02d6dbc07400237f711e87be53d574abcf7dbba1d91b156d65b16f379e93"
+        },
+        {
+          "file": "br1_domain.py",
+          "sha256": "325d68f5d943135c1fb3f1dddae83885707d64503dfd986dc44baf374fd509ea"
+        }
+      ],
+      "projection": "Original event-step routines and their domain exception"
+    },
+    "tiv_repro/br1_verify.py": {
+      "upstream": [
+        {
+          "file": "q13_live_worker.py",
+          "sha256": "1e7149a1daa63d5b48648adc5cbd3382f6c85eef73b9b0030fc18f180d16bfff"
+        },
+        {
+          "file": "interval_certificate.py",
+          "sha256": "75a9d6827667464e4ef05332f065028def27835ca741001403aeda8fb152cc92"
+        },
+        {
+          "file": "audit.py",
+          "sha256": "160a1d2b95ca87bc71ca21ab53fa420a81a0f5c852d41e2c9ba628313ba50c7f"
+        },
+        {
+          "file": "verify_pairs.py",
+          "sha256": "8d5cb82d827249affdecebe6f827615f44b3baf20055a030bbe88bc5b410f01c"
+        },
+        {
+          "file": "model-identity.json",
+          "sha256": "fe41201d36db054212be5d472f3e0e3308505683f5dc743a5f70c073bb0f6f65"
+        }
+      ],
+      "projection": "Original verification routines with standalone model tag check; unrelated live worker and historical model file checks are outside this extraction."
+    },
+    "tiv_repro/near_threshold.py": {
+      "upstream": [
+        {
+          "file": "stage2b-recompute.py",
+          "sha256": "c386ed4495004652c8ad67dd38ec74e1d58be4b2e69a195ae1adf9088322a7c4"
+        }
+      ],
+      "projection": "Original aggregation, with historical paths and TeX output omitted"
+    },
+    "tiv_repro/statistics.py": {
+      "upstream": [
+        {
+          "file": "statistics_polish.py",
+          "sha256": "191215ce1fe1df3b786e77901f8a9ca7740d54f2cbe4963ca889d595f6a5203a"
+        }
+      ],
+      "projection": "Original statistical computations, reading public projections and a gzipped call ledger"
+    }
+  }
+}
